@@ -1,0 +1,850 @@
+{
+  "name": "soham.joshi-soham.joshi-Assignment-3",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-3f15e0ade81f",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "mtu": 1500,
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "Host-A": {
+      "index": "0",
+      "shortname": "Host-A",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-A",
+      "fqdn": "Host-A.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-A",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.30",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::1e",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:09:03:15",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-A",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-A",
+        "clab-node-name": "Host-A",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Host-B": {
+      "index": "1",
+      "shortname": "Host-B",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-B",
+      "fqdn": "Host-B.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-B",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.33",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::21",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:d5:eb:85",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-B",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-B",
+        "clab-node-name": "Host-B",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Host-C": {
+      "index": "2",
+      "shortname": "Host-C",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-C",
+      "fqdn": "Host-C.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-C",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.37",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::25",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:d7:e7:39",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-C",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-C",
+        "clab-node-name": "Host-C",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Host-D": {
+      "index": "3",
+      "shortname": "Host-D",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-D",
+      "fqdn": "Host-D.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-D",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.92",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5c",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:35:da:56",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-D",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-D",
+        "clab-node-name": "Host-D",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Host-E": {
+      "index": "4",
+      "shortname": "Host-E",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-E",
+      "fqdn": "Host-E.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-E",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.82",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::52",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:fc:a5:1e",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-E",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-E",
+        "clab-node-name": "Host-E",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Host-F": {
+      "index": "5",
+      "shortname": "Host-F",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-F",
+      "fqdn": "Host-F.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-F",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.93",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5d",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:de:83:1f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Host-F",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Host-F",
+        "clab-node-name": "Host-F",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf1": {
+      "index": "6",
+      "shortname": "Leaf1",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf1",
+      "fqdn": "Leaf1.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf1",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.91",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5b",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:bd:bb:6f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf1",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf1",
+        "clab-node-name": "Leaf1",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf2": {
+      "index": "7",
+      "shortname": "Leaf2",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf2",
+      "fqdn": "Leaf2.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf2",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.32",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::20",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:68:85:2e",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf2",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf2",
+        "clab-node-name": "Leaf2",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf3": {
+      "index": "8",
+      "shortname": "Leaf3",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf3",
+      "fqdn": "Leaf3.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf3",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.31",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::1f",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:7d:f6:30",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf3",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf3",
+        "clab-node-name": "Leaf3",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf4": {
+      "index": "9",
+      "shortname": "Leaf4",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf4",
+      "fqdn": "Leaf4.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf4",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.35",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::23",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:ac:ee:dd",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf4",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf4",
+        "clab-node-name": "Leaf4",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf5": {
+      "index": "10",
+      "shortname": "Leaf5",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf5",
+      "fqdn": "Leaf5.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf5",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.36",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::24",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:10:57:a2",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf5",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf5",
+        "clab-node-name": "Leaf5",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Leaf6": {
+      "index": "11",
+      "shortname": "Leaf6",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf6",
+      "fqdn": "Leaf6.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf6",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.38",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::26",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:43:c2:4d",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Leaf6",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Leaf6",
+        "clab-node-name": "Leaf6",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Spine1": {
+      "index": "12",
+      "shortname": "Spine1",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Spine1",
+      "fqdn": "Spine1.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Spine1",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.94",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5e",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:3d:91:8f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Spine1",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Spine1",
+        "clab-node-name": "Spine1",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Spine2": {
+      "index": "13",
+      "shortname": "Spine2",
+      "longname": "clab-soham.joshi-soham.joshi-Assignment-3-Spine2",
+      "fqdn": "Spine2.soham.joshi-soham.joshi-Assignment-3.io",
+      "group": "",
+      "labdir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Spine2",
+      "kind": "ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.34",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::22",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:e9:fc:5c",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3f15e0ade81f",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/clab-soham.joshi-soham.joshi-Assignment-3/Spine2",
+        "clab-node-longname": "clab-soham.joshi-soham.joshi-Assignment-3-Spine2",
+        "clab-node-name": "Spine2",
+        "clab-node-type": "",
+        "clab-owner": "soham.joshi",
+        "clab-topo-file": "/home/clab_nfs_share/containerlab_topologies/soham.joshi/soham.joshi-soham.joshi-Assignment-3/soham.joshi-soham.joshi-Assignment-3.yaml",
+        "containerlab": "soham.joshi-soham.joshi-Assignment-3"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:2d:41:e7",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:6f:50:dc",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:38:8e:c8",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:6e:92:79",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:0b:91:92",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf3",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:4f:ff:26",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:05:6d:78",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf4",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:8e:65:6d",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:ec:ba:f7",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf5",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:ba:70:3b",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine1",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:9e:5b:9f",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf6",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:9b:95:c6",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:e3:06:7b",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:e6:f4:0f",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:d6:77:cf",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:ff:4e:57",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:63:e8:a4",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf3",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:f7:38:ed",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:93:21:1a",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf4",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:2c:3a:45",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:ae:46:1e",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf5",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:0f:f5:cd",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Spine2",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:23:d7:76",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf6",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:64:6d:21",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf1",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:75:8d:38",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-B",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:01:67:9c",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf1",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:0f:fe:d7",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-A",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:c0:b6:1f",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf2",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:f3:c8:72",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-B",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:a2:95:e4",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf2",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:98:98:4e",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-A",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:e7:e9:9f",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf3",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:a2:8e:df",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-D",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:44:4f:c2",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf3",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:02:c5:d6",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-C",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:30:f6:da",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf4",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:dc:9d:fb",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-D",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:6f:69:d6",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf4",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:60:9e:74",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-C",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:86:1f:57",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf5",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:5e:ef:ce",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-E",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:07:12:fe",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf6",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:e4:a1:b9",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-E",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:23:7d:b1",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf5",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:7f:34:30",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-F",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:45:90:3f",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf6",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:d9:ca:d9",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Host-F",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:d1:ab:d1",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf1",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:37:37:43",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf2",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:a6:13:96",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf1",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:5a:a7:68",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf2",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:00:05:7b",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf3",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:85:a5:9c",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf4",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:7b:bd:37",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "Leaf3",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:80:f6:ca",
+        "peer": "z"
+      },
+      "z": {
+        "node": "Leaf4",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:1e:15:a3",
+        "peer": "a"
+      }
+    }
+  ]
+}

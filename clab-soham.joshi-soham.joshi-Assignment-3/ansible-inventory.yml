@@ -1,0 +1,41 @@
+all:
+  vars:
+    # The generated inventory is assumed to be used from the clab host.
+    # Hence no http proxy should be used. Therefore we make sure the http
+    # module does not attempt using any global http proxy.
+    ansible_httpapi_use_proxy: false
+  children:
+    ceos:
+      vars:
+        # ansible_connection: set ansible_connection variable if required
+        ansible_user: admin
+        ansible_password: admin
+      hosts:
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-A:
+          ansible_host: 172.20.20.30
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-B:
+          ansible_host: 172.20.20.33
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-C:
+          ansible_host: 172.20.20.37
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-D:
+          ansible_host: 172.20.20.92
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-E:
+          ansible_host: 172.20.20.82
+        clab-soham.joshi-soham.joshi-Assignment-3-Host-F:
+          ansible_host: 172.20.20.93
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf1:
+          ansible_host: 172.20.20.91
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf2:
+          ansible_host: 172.20.20.32
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf3:
+          ansible_host: 172.20.20.31
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf4:
+          ansible_host: 172.20.20.35
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf5:
+          ansible_host: 172.20.20.36
+        clab-soham.joshi-soham.joshi-Assignment-3-Leaf6:
+          ansible_host: 172.20.20.38
+        clab-soham.joshi-soham.joshi-Assignment-3-Spine1:
+          ansible_host: 172.20.20.94
+        clab-soham.joshi-soham.joshi-Assignment-3-Spine2:
+          ansible_host: 172.20.20.34

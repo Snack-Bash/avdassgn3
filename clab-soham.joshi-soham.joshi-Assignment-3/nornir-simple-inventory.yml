@@ -1,0 +1,71 @@
+---
+Host-A:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.30
+Host-B:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.33
+Host-C:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.37
+Host-D:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.92
+Host-E:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.82
+Host-F:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.93
+Leaf1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.91
+Leaf2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.32
+Leaf3:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.31
+Leaf4:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.35
+Leaf5:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.36
+Leaf6:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.38
+Spine1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.94
+Spine2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.20.20.34
